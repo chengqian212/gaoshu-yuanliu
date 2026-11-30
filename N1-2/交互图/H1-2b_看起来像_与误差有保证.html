@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>H1-2b｜看起来像，与误差有保证</title>
+<style>
+:root{--ink:#253442;--muted:#566675;--line:#dce4eb;--blue:#236aa6;--orange:#a65d1d;--soft:#f5f8fb;--green:#256347}*{box-sizing:border-box}body{margin:0;background:white;color:var(--ink);font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;line-height:1.65}main{max-width:1180px;margin:auto;padding:32px 24px 28px}header{margin-bottom:24px}.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--muted);margin:0 0 5px}h1{font-size:clamp(25px,4vw,36px);line-height:1.35;margin:0 0 9px;font-weight:650}p{margin:8px 0}header p{color:var(--muted)}h2{font-size:20px;line-height:1.4;margin:0 0 6px}h3{font-size:16px;margin:0 0 6px}.setup{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:22px}.intro{margin:0 0 16px}.fields{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:end}label{display:block;font-weight:600;font-size:15px}input,button{font:inherit}input[type=text],input[type=number]{width:100%;min-width:0;height:46px;border:1px solid #9dabb8;border-radius:6px;background:white;color:var(--ink);padding:8px 12px;margin-top:6px}input:disabled{background:#f1f4f7;color:#647080}button{border:1px solid var(--blue);border-radius:6px;background:var(--blue);color:white;padding:9px 18px;min-height:46px;cursor:pointer;white-space:normal;font-weight:600}button.secondary{color:var(--ink);background:white;border-color:#9dabb8}button:hover{filter:brightness(.95)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e3a954;outline-offset:3px}.help{font-size:13px;color:var(--muted);font-weight:400}.error{color:#a13224;font-size:14px;min-height:23px;margin:8px 0 0}.error:empty{display:none}.controls{padding:18px 0 0;margin-top:16px;border-top:1px solid var(--line)}fieldset{border:0;padding:0;margin:0;min-width:0}.controltop{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}.nlabel{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}input[type=range]{display:block;width:100%;min-height:48px;margin:6px 0;accent-color:var(--blue);cursor:pointer}.rangeends{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.lock{color:var(--muted);font-size:14px;margin:8px 0 0}.status{border-left:3px solid #8e9ba8;background:var(--soft);padding:12px 15px;margin-top:16px}.status[data-state=met]{border-color:var(--green);background:#f1f8f4}.status[data-state=limited]{border-color:var(--orange);background:#fff8ef}.status strong{display:block;font-weight:650}.status p{font-size:14px;margin:5px 0 0}.panels{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.panel{border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}.prompt{color:var(--muted);font-size:14px;margin:3px 0 13px}.geometry{display:block;width:100%;height:auto;max-width:490px;margin:auto}.legend{display:flex;gap:10px 20px;flex-wrap:wrap;font-size:13px;margin:8px 0 0}.legend span{display:inline-flex;align-items:center;gap:7px}.swatch{display:inline-block;width:22px;border-top:2px solid var(--ink)}.swatch.inside{border-color:var(--blue)}.swatch.outside{border-color:var(--orange);border-top-style:dashed}.caption{font-size:13px;color:var(--muted);margin-top:12px}.formula{background:var(--soft);border-radius:6px;padding:10px 12px;font-size:15px;margin-bottom:16px}.formula div{white-space:normal}.math{font-family:Georgia,"Times New Roman",serif;font-size:1.12em}.badge{display:inline-block;background:#edf2f6;color:#52616e;border-radius:4px;padding:1px 6px;font-size:11px;font-weight:400;vertical-align:middle}.axis{display:block;width:100%;height:auto}.axis text{font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;fill:var(--muted);font-size:13px}.axis .aLabel{font-size:14px;font-weight:600}.readouts{display:grid;gap:0;margin:10px 0 18px}.readout{padding:9px 0;border-bottom:1px solid var(--line)}.readout dt{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;align-items:center}.readout dd{font-family:ui-monospace,Consolas,monospace;font-size:20px;font-variant-numeric:tabular-nums;margin:4px 0 0;overflow-wrap:anywhere}.zoom{border-top:1px solid var(--line);padding-top:14px}.zoomnote{font-size:12px;color:var(--muted);margin:2px 0 0}.notice{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:24px}details{border:1px solid var(--line);border-radius:9px;padding:15px 18px;margin-top:20px}summary{cursor:pointer;font-weight:600;min-height:30px}details p{font-size:15px;margin:12px 0 0}sub{font-size:.75em} [hidden]{display:none!important}@media(max-width:760px){main{padding:22px 14px}.fields{grid-template-columns:1fr}.fields button{width:100%}.panels{grid-template-columns:1fr;gap:16px}.setup,.panel{padding:16px}.readout dd{font-size:19px}.controltop{gap:8px}h1{font-size:27px}.legend{gap:8px 15px}}
+</style>
+</head>
+<body>
+<main>
+<header><p class="eyebrow">H1-2b · 割圆与误差</p><h1>看起来像，与误差有保证</h1><p>圆的大小保持不变。让轮廓的变化，与面积区间的变化相互对照。</p></header>
+<section class="setup" aria-labelledby="setupTitle">
+<h2 id="setupTitle">先提出精度，再记录猜测</h2>
+<p class="intro">这里的 ε 表示：希望上下界之差不超过 ε，即 <span class="math">Uₙ − Lₙ ≤ ε</span>。它是<strong>区间宽度目标</strong>。</p>
+<form id="predictionForm" novalidate>
+<div class="fields">
+<div><label for="epsilon">精度目标 ε</label><input id="epsilon" type="text" inputmode="decimal" value="0.001" autocomplete="off" aria-describedby="epsHelp error"><div id="epsHelp" class="help">输入正数，例如 0.001 或 1e-6。</div></div>
+<div><label for="guess">你猜需要多少条边？</label><input id="guess" type="number" min="3" step="1" placeholder="输入整数" autocomplete="off" aria-describedby="guessHelp error"><div id="guessHelp" class="help">先猜一个边数，再通过滑块检验。</div></div>
+<button id="record" type="button">记录猜测</button>
+</div><p id="error" class="error" role="alert"></p>
+</form>
+<div class="controls">
+<fieldset id="explore" disabled><div class="controltop"><label for="sides" class="nlabel">边数 n = <output id="nValue" for="sides">6</output></label><span class="help">每格边数翻倍 · 键盘方向键可逐格选择</span></div><input id="sides" type="range" min="0" max="10" step="1" value="0" aria-valuetext="6 条边"><div class="rangeends"><span>6 边</span><span>有限上限：6144 边</span></div></fieldset>
+<p id="lock" class="lock">记录猜测后开放滑块；先观察初始的六边形。</p>
+<div id="status" class="status" role="status" aria-live="polite" aria-atomic="true"><strong id="statusTitle">等待记录精度与猜测</strong><p id="statusDetail">不会提前显示所需边数。所有可选边数均为有限值。</p><p id="comparison" hidden></p></div>
+<button id="reset" type="button" class="secondary" style="margin-top:14px">重新尝试</button>
+</div>
+</section>
+<div class="panels">
+<section class="panel" aria-labelledby="visualTitle"><h2 id="visualTitle">① 轮廓的视觉差别</h2><p class="prompt">观察轮廓之间的视觉差别。</p>
+<svg id="geometry" class="geometry" viewBox="0 0 460 460" role="img" aria-labelledby="geometryTitle geometryDesc"><title id="geometryTitle">单位圆与内接、外切正六边形</title><desc id="geometryDesc">圆的显示半径固定为150。蓝色实线是内接多边形，棕色虚线是外切多边形，深灰色为圆。</desc><polygon id="outerPolygon" fill="#fbf0e3" stroke="#a65d1d" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/><circle cx="230" cy="230" r="150" fill="#fff" stroke="none"/><polygon id="innerPolygon" fill="#e4f0f9" stroke="none"/><circle cx="230" cy="230" r="150" fill="none" stroke="#343a40" stroke-width="1.3"/><polygon id="innerOutline" fill="none" stroke="#236aa6" stroke-width="1.8" stroke-linejoin="round"/><line x1="230" y1="230" x2="380" y2="230" stroke="#627383" stroke-width="1"/><circle cx="230" cy="230" r="2.5" fill="#343a40"/><text x="290" y="220" fill="#343a40" font-size="16">r = 1</text><text x="222" y="250" fill="#343a40" font-size="14">O</text></svg>
+<div class="legend"><span><i class="swatch inside"></i>内接正多边形</span><span><i class="swatch"></i>单位圆</span><span><i class="swatch outside"></i>外切正多边形</span></div>
+<p class="caption">圆的显示尺寸固定。边数始终有限；受屏幕分辨率影响，轮廓可能难以区分，这不表示面积相等。</p>
+</section>
+<section class="panel" aria-labelledby="numericTitle"><h2 id="numericTitle">② 面积的包围区间 <span class="badge">数值演示</span></h2><p class="prompt">观察上下界及其差值。</p>
+<div class="formula"><div><span class="math">Lₙ = (n/2) sin(2π/n)</span> · 内接面积</div><div><span class="math">Uₙ = n tan(π/n)</span> · 外切面积</div><div>数学上的严格关系：<span class="math">Lₙ &lt; π &lt; Uₙ</span></div></div>
+<h3>固定尺度：面积 2.5—3.6 <span class="badge">数值演示</span></h3>
+<svg class="axis" id="fixedAxis" viewBox="0 0 460 136" role="img" aria-label="固定尺度的面积包围区间"><g id="fixedTicks"></g><line id="piFixed" y1="23" y2="96" stroke="#687783" stroke-width="1" stroke-dasharray="3 4"/><text id="piFixedLabel" y="16" text-anchor="middle">π（参考位置）</text><line id="fixedInterval" y1="60" y2="60" stroke="#7eaccd" stroke-width="10"/><line id="fixedL" y1="49" y2="71" stroke="#236aa6" stroke-width="2"/><line id="fixedU" y1="49" y2="71" stroke="#a65d1d" stroke-width="2"/><path id="fixedLeaderL" fill="none" stroke="#236aa6" stroke-width="1"/><path id="fixedLeaderU" fill="none" stroke="#a65d1d" stroke-width="1"/><text x="145" y="91" text-anchor="middle" class="aLabel">Lₙ · 下界</text><text x="335" y="91" text-anchor="middle" class="aLabel">Uₙ · 上界</text></svg>
+<p class="zoomnote">这条数轴的尺度始终不变；区间过窄时，端点标记可能重叠。</p>
+<dl class="readouts"><div class="readout"><dt>内接面积 Lₙ · 下界 <span class="badge">数值演示</span></dt><dd id="lower"></dd></div><div class="readout"><dt>外切面积 Uₙ · 上界 <span class="badge">数值演示</span></dt><dd id="upper"></dd></div><div class="readout"><dt>区间宽度 Uₙ − Lₙ <span class="badge">数值演示</span></dt><dd id="width"></dd></div></dl>
+<div class="zoom"><h3>局部放大 · 自动变尺度 <span class="badge">数值演示</span></h3><p class="zoomnote">仅用于分辨端点。不同边数下，这里的线段长度不能直接比较。</p><svg class="axis" id="zoomAxis" viewBox="0 0 460 105" role="img" aria-label="自动变尺度的局部放大区间"><line x1="40" x2="420" y1="46" y2="46" stroke="#dce4eb"/><line x1="90" x2="370" y1="46" y2="46" stroke="#7eaccd" stroke-width="10"/><line x1="90" x2="90" y1="34" y2="58" stroke="#236aa6" stroke-width="2"/><line x1="370" x2="370" y1="34" y2="58" stroke="#a65d1d" stroke-width="2"/><line id="piZoom" y1="20" y2="63" stroke="#687783" stroke-dasharray="3 4"/><text id="piZoomLabel" y="15" text-anchor="middle">π（参考位置）</text><text x="90" y="80" text-anchor="middle" class="aLabel">Lₙ</text><text x="370" y="80" text-anchor="middle" class="aLabel">Uₙ</text></svg><p id="zoomScale" class="zoomnote"></p></div>
+</section>
+</div>
+<p class="notice">上下界关系有数学依据；本页面显示的端点与达标判断使用浮点计算，仅作数值演示，不构成严格认证。端点与宽度显示保留足够有效数字；显示值即使因舍入相同，也不能据此认定误差为零。π 的标记使用浮点参考值。</p>
+<details><summary>思考题：为什么上下界比单独一个近似值更有用？</summary><p>上下界同时提供数值所在范围与误差控制信息；单独一个近似值通常不能说明它离真实值多远。如果真实值位于 [Lₙ, Uₙ] 内，取中点作为近似值，它到真实值的距离不超过区间宽度的一半。这一数学结论与页面浮点数值是否经过严格认证，是两个不同的问题。</p></details>
+<noscript><p>请启用浏览器 JavaScript，以使用猜测记录与边数滑块。</p></noscript>
+</main>
+<script>
+'use strict';
+(()=>{
+const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+const choices=Array.from({length:11},(_,k)=>6*2**k);
+let prediction=null;
+const values=n=>{const lower=n/2*Math.sin(2*Math.PI/n),upper=n*Math.tan(Math.PI/n);return {lower,upper,width:upper-lower};};
+function fmt(v){return v!==0 && (Math.abs(v)<0.0001 || Math.abs(v)>=1e7)?v.toExponential(11):v.toPrecision(13);}
+function points(n,r,offset){return Array.from({length:n},(_,i)=>{const a=offset+2*Math.PI*i/n;return `${230+r*Math.cos(a)},${230-r*Math.sin(a)}`;}).join(' ');}
+const mapFixed=v=>40+(v-2.5)/1.1*380;
+for(let i=0;i<=11;i++){
+ const x=40+i/11*380;
+ const line=document.createElementNS(NS,'line');
+ for(const [k,v] of Object.entries({x1:x,x2:x,y1:104,y2:110,stroke:'#98a5b0'}))line.setAttribute(k,v);
+ const text=document.createElementNS(NS,'text');text.setAttribute('x',x);text.setAttribute('y','129');text.setAttribute('text-anchor','middle');text.textContent=(2.5+i*.1).toFixed(1);
+ $('fixedTicks').append(line,text);
+}
+const baseline=document.createElementNS(NS,'line');for(const [k,v]of Object.entries({x1:40,x2:420,y1:104,y2:104,stroke:'#98a5b0'}))baseline.setAttribute(k,v);$('fixedTicks').prepend(baseline);
+function updateStatus(n,width){
+ if(!prediction)return;
+ const {eps,guess,epsText}=prediction;
+ const positive=Number.isFinite(width)&&width>0;
+ const met=positive&&width<=eps;
+ const insufficient=eps<values(choices[choices.length-1]).width;
+ $('status').dataset.state=met?'met':insufficient||!positive?'limited':'pending';
+ $('statusTitle').textContent=met?'数值演示中已达到目标':'数值演示中尚未达到目标';
+ $('statusDetail').textContent=`数值演示：当前 ${n} 边，区间宽度 ${fmt(width)} ${met?'≤':'>'} ε = ${epsText}。`+(insufficient?' 当前演示范围不足：在 6—6144 边内无法达到这个宽度目标。可重新尝试较大的 ε。':' 这里只检验当前选择，不提前显示所需边数。');
+ if(!positive)$('statusDetail').textContent='当前浮点计算不足以分辨正的区间宽度，不能据此宣称误差为零或已经达标。';
+ let comparison=`已记录：你猜 ${guess} 边。`;
+ if(n<guess)comparison+=met?' 当前边数比猜测少，数值演示已达到目标。':' 当前边数比猜测少，还不能据此判定你的猜测。';
+ else if(n===guess)comparison+=met?' 恰好检验到猜测边数，数值演示已达到目标；这不表示它是最小边数。':' 恰好检验到猜测边数，数值演示尚未达到目标。';
+ else comparison+=met?' 当前边数比猜测多，数值演示已达到目标；这不能说明猜测边数是否已足够。':' 当前边数比猜测多，数值演示仍未达到目标；猜测边数也不足。';
+ if(guess<6||guess>6144)comparison+=' 你的猜测不在本滑块的演示范围内。';
+ else if(!choices.includes(guess))comparison+=' 滑块仅提供翻倍边数，无法直接检验这一猜测；可观察它两侧的可选边数。';
+ $('comparison').textContent=comparison;$('comparison').hidden=false;
+}
+function render(){
+ const n=choices[Number($('sides').value)],{lower,upper,width}=values(n);
+ $('nValue').textContent=n;$('sides').setAttribute('aria-valuetext',`${n} 条边`);
+ const inner=points(n,150,Math.PI/2-Math.PI/n);
+ $('innerPolygon').setAttribute('points',inner);$('innerOutline').setAttribute('points',inner);
+ // Each outer side is tangent to the unit circle. Its vertices have radius sec(pi/n).
+ $('outerPolygon').setAttribute('points',points(n,150/Math.cos(Math.PI/n),Math.PI/2));
+ $('geometryTitle').textContent=`单位圆与内接、外切正 ${n} 边形`;
+ $('lower').textContent=fmt(lower);$('upper').textContent=fmt(upper);$('width').textContent=width>0?fmt(width):'浮点分辨率不足';
+ const l=mapFixed(lower),u=mapFixed(upper),p=mapFixed(Math.PI);
+ $('fixedInterval').setAttribute('x1',l);$('fixedInterval').setAttribute('x2',u);
+ for(const [id,x]of [['fixedL',l],['fixedU',u],['piFixed',p]]){ $(id).setAttribute('x1',x);$(id).setAttribute('x2',x);}
+ $('piFixedLabel').setAttribute('x',p);
+ $('fixedLeaderL').setAttribute('d',`M ${l},71 L 145,76 L 145,79`);
+ $('fixedLeaderU').setAttribute('d',`M ${u},71 L 335,76 L 335,79`);
+ const zp=90+(Math.PI-lower)/width*280;
+ $('piZoom').setAttribute('x1',zp);$('piZoom').setAttribute('x2',zp);$('piZoomLabel').setAttribute('x',zp);
+ $('zoomScale').textContent=`数值演示：放大视图中 Lₙ 到 Uₙ 的跨度代表 ${fmt(width)}；此尺度随边数变化。`;
+ updateStatus(n,width);
+}
+function recordPrediction(){
+ if(prediction)return;
+ const epsText=$('epsilon').value.trim(),guessText=$('guess').value.trim();
+ const decimal=/^\+?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i;
+ const eps=Number(epsText),guess=Number(guessText);
+ if(!decimal.test(epsText)||!Number.isFinite(eps)||eps<=0){$('error').textContent='请输入有限的正数 ε；过小以至浮点下溢的数无法用于本演示。';$('epsilon').focus();return;}
+ if(!guessText||!Number.isSafeInteger(guess)||guess<3){$('error').textContent='猜测边数须为不小于 3 的整数，且不超过 9007199254740991。';$('guess').focus();return;}
+ prediction={eps,guess,epsText};$('error').textContent='';
+ $('epsilon').disabled=true;$('guess').disabled=true;$('record').disabled=true;$('record').textContent='猜测已记录';
+ $('explore').disabled=false;$('lock').textContent='现在拖动滑块：6、12、24、48……观察轮廓与区间如何变化。';
+ render();$('sides').focus();
+}
+// 直接处理按钮点击，兼容禁止表单提交的 notebook 沙箱。
+$('record').addEventListener('click',recordPrediction);
+$('predictionForm').addEventListener('submit',event=>{event.preventDefault();recordPrediction();});
+for(const id of ['epsilon','guess']){
+ $(''+id).addEventListener('keydown',event=>{
+  if(event.key==='Enter'){event.preventDefault();recordPrediction();}
+ });
+}
+$('sides').addEventListener('input',render);
+$('reset').addEventListener('click',()=>{
+ prediction=null;$('epsilon').disabled=false;$('guess').disabled=false;$('record').disabled=false;$('record').textContent='记录猜测';
+ $('guess').value='';$('explore').disabled=true;$('sides').value='0';$('error').textContent='';
+ $('lock').textContent='记录猜测后开放滑块；先观察初始的六边形。';
+ $('status').removeAttribute('data-state');$('statusTitle').textContent='等待记录精度与猜测';$('statusDetail').textContent='不会提前显示所需边数。所有可选边数均为有限值。';$('comparison').hidden=true;
+ document.querySelector('details').open=false;render();$('epsilon').focus();
+});
+render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+{
+  "notebook": "notebooks/N1-2_无限接近怎么说清.ipynb",
+  "resources": [
+    {
+      "id": "F1-2a",
+      "type": "png",
+      "required": true,
+      "status": "embedded",
+      "path": "../图示/F1-2a_割圆为什么产生一串数.png",
+      "cell_id": "rev2-004",
+      "problem_ids": [],
+      "purpose": "割圆步骤与数列项的对应",
+      "plan": "既有已嵌入资源；本次按实际路径登记。",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "本轮仅核对文件和Notebook引用，不追认旧素材功能/前端实测。"
+    },
+    {
+      "id": "F1-2b",
+      "type": "png",
+      "required": true,
+      "status": "embedded",
+      "path": "../图示/F1-2b_静态时间线.png",
+      "cell_id": "rev2-026",
+      "problem_ids": [],
+      "purpose": "误差控制问题的历史线索",
+      "plan": "既有已嵌入资源；本次按实际路径登记。",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "本轮仅核对文件和Notebook引用，不追认旧素材功能/前端实测。"
+    },
+    {
+      "id": "F1-2c",
+      "type": "png",
+      "required": true,
+      "status": "embedded",
+      "path": "../图示/F1-2c_静态定义图.png",
+      "cell_id": "rev2-029",
+      "problem_ids": [],
+      "purpose": "文字、符号与图像对应",
+      "plan": "既有已嵌入资源；本次按实际路径登记。",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "本轮仅核对文件和Notebook引用，不追认旧素材功能/前端实测。"
+    },
+    {
+      "id": "F1-2d",
+      "type": "png",
+      "required": true,
+      "status": "embedded",
+      "path": "../图示/F1-2d_两目标与有限开头.png",
+      "cell_id": "rev2-045",
+      "problem_ids": [],
+      "purpose": "两个目标的不交邻域及控制有限开头的统一界",
+      "plan": "按原占位制作并原位插入；详见制作材料/H1-2c_F1-2d_制作验收.md。",
+      "checks": {
+        "functional": true,
+        "frontend": false
+      },
+      "evidence": "制作材料/验证_H1-2c_F1-2d/browser-report.json；独立浏览器检查，尚未在实际Jupyter前端验收。"
+    },
+    {
+      "id": "H1-2a",
+      "type": "game",
+      "required": true,
+      "status": "embedded",
+      "path": "../交互图/H1-2a_尾部对抗游戏.html",
+      "cell_id": "asset-h1-2a-display",
+      "problem_ids": [
+        "1-2-H1a-1",
+        "1-2-H1a-2",
+        "1-2-H1a-3",
+        "1-2-H1a-Q"
+      ],
+      "purpose": "通过尾部保证与违规项理解量词",
+      "plan": "既有已嵌入资源；本次按实际路径登记。",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "本轮仅核对文件和Notebook引用，不追认旧素材功能/前端实测。"
+    },
+    {
+      "id": "H1-2b",
+      "type": "interactive",
+      "required": true,
+      "status": "embedded",
+      "path": "../交互图/H1-2b_看起来像_与误差有保证.html",
+      "cell_id": "asset-h1-2b-display",
+      "problem_ids": [
+        "1-2-G1"
+      ],
+      "purpose": "比较视觉近似与面积上下界",
+      "plan": "既有已嵌入资源；本次按实际路径登记。",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "本轮仅核对文件和Notebook引用，不追认旧素材功能/前端实测。"
+    },
+    {
+      "id": "H1-2c",
+      "type": "interactive",
+      "required": true,
+      "status": "embedded",
+      "path": "../交互图/H1-2c_二分误差证书.html",
+      "cell_id": "asset-h1-2c-display",
+      "problem_ids": [
+        "1-2-T1",
+        "1-2-P1"
+      ],
+      "purpose": "先猜左右半区，再用精确平方比较保持√2上下界与误差证书",
+      "plan": "按原占位制作并原位插入；详见制作材料/H1-2c_F1-2d_制作验收.md。",
+      "checks": {
+        "functional": true,
+        "frontend": false
+      },
+      "evidence": "制作材料/验证_H1-2c_F1-2d/browser-report.json；独立浏览器检查，尚未在实际Jupyter前端验收。"
+    },
+    {
+      "id": "V1-2",
+      "type": "video",
+      "required": true,
+      "status": "embedded",
+      "path": "../视频/V1-2_进入一次不等于此后都在.mp4",
+      "cell_id": "asset-v1-2-display",
+      "problem_ids": [],
+      "purpose": "比较一次进入与整个尾部的保证",
+      "plan": "既有已嵌入资源；本次按实际路径登记。",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "本轮仅核对文件和Notebook引用，不追认旧素材功能/前端实测。"
+    }
+  ],
+  "notes": "2026-11-24创建。status=embedded表示文件已在Notebook插入，不代表全部资源本轮重新功能验收；checks.frontend指实际Notebook前端。新增HTML的独立Chrome检查另见报告。"
+}

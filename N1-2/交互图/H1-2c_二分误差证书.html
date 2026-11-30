@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>H1-2c｜二分误差证书</title>
+<style>
+:root{--ink:#253442;--muted:#566675;--line:#dce4eb;--blue:#236aa6;--orange:#a65d1d;--soft:#f5f8fb;--green:#256347}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.6}main{max-width:1120px;margin:auto;padding:22px}h1{font-size:clamp(25px,4vw,34px);margin:2px 0 8px}h2{font-size:19px;margin:0 0 8px}p{margin:8px 0}.eyebrow,.note{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}.panel{border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}label{display:block;font-weight:600}button,select,textarea{font:inherit}button,select{min-height:44px;border:1px solid #9dabb8;border-radius:7px;padding:8px 12px;background:#fff;color:var(--ink)}button{cursor:pointer}button.primary{background:var(--blue);color:#fff;border-color:var(--blue)}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #e3a954;outline-offset:2px}.choices{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.choices button[aria-pressed=true]{background:#e4f0f9;border:2px solid var(--blue)}textarea{display:block;width:100%;min-height:100px;padding:10px;margin:8px 0;border:1px solid #9dabb8;border-radius:7px;resize:vertical}svg{width:100%;height:auto;display:block}svg text{font-family:system-ui,"Microsoft YaHei",sans-serif;fill:var(--muted);font-size:15px}.numbers{margin:8px 0}.numbers div{border-bottom:1px solid var(--line);padding:7px 0}.numbers dt{font-size:13px;color:var(--muted)}.numbers dd{font-family:ui-monospace,Consolas,monospace;margin:3px 0 0;overflow-wrap:anywhere;font-size:16px}.message{padding:10px 12px;background:var(--soft);border-left:3px solid var(--blue);margin:12px 0}.message[data-ok=true]{border-color:var(--green);background:#f1f8f4}.message[data-ok=false]{border-color:var(--orange);background:#fff8ef}details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:600}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}.badge{color:var(--blue);font-weight:650}#status,#feedback{overflow-wrap:anywhere}.full{margin-top:16px}@media(max-width:760px){main{padding:16px 12px}.grid{grid-template-columns:1fr}.panel{padding:14px}.choices button{flex:1}.numbers dd{font-size:15px}}
+</style></head><body><main>
+<header><p class="eyebrow">高数源流 · 1.2 · H1-2c</p><h1>每留一半，误差怎样有保证？</h1><p>从 [1,2] 出发逼近 √2。先猜下一步留下哪一半，再用中点的平方核对。</p></header>
+<div class="grid"><section class="panel" aria-labelledby="visual-title"><h2 id="visual-title">① 看当前区间</h2>
+<p>已完成 <strong id="iteration">0</strong> 次二分。蓝色为保留区间，橙点为当前中点。</p>
+<svg viewBox="0 0 520 120" role="img" aria-label="固定尺度下保留区间的位置"><text x="22" y="22">固定尺度 [1,2]</text><line x1="35" y1="65" x2="485" y2="65" stroke="#b6c5d2" stroke-width="2"/><line id="fixed-band" x1="35" x2="485" y1="65" y2="65" stroke="#236aa6" stroke-width="12"/><circle id="fixed-mid" cx="260" cy="65" r="5" fill="#a65d1d"/><text x="35" y="100" text-anchor="middle">1</text><text x="485" y="100" text-anchor="middle">2</text></svg>
+<p class="note">固定图的位置是近似显示。区间窄于一像素时，只能看见中点标记；下方精确分数仍能区分端点。</p>
+<svg viewBox="0 0 520 120" role="img" aria-label="当前区间局部放大，中点距离任一端点为区间半宽"><text x="22" y="22">局部放大：每一步都重新定尺度</text><line x1="50" y1="65" x2="470" y2="65" stroke="#236aa6" stroke-width="10"/><circle cx="260" cy="65" r="6" fill="#a65d1d"/><path d="M50 53V77 M470 53V77" stroke="#236aa6" stroke-width="2"/><text x="50" y="104" text-anchor="middle">L</text><text x="260" y="104" text-anchor="middle">中点 m</text><text x="470" y="104" text-anchor="middle">U</text></svg>
+<dl class="numbers"><div><dt>严格包围区间：L &lt; √2 &lt; U</dt><dd id="interval"></dd></div><div><dt>当前中点 m=(L+U)/2</dt><dd id="midpoint"></dd></div><div><dt>区间宽度 U−L=2⁻ᵏ</dt><dd id="width"></dd></div><div><dt>中点误差保证 |m−√2| ≤ (U−L)/2</dt><dd id="radius"></dd></div></dl>
+<div class="row"><label for="target">要求误差严格小于</label><select id="target"><option value="1000">1/1000</option><option value="1000000">1/1000000</option><option value="1000000000000">1/1000000000000</option></select></div><p id="certificate" class="message" role="status"></p>
+</section><section class="panel" aria-labelledby="action-title"><h2 id="action-title">② 先猜，再核对</h2><p class="badge">1-2-T1 · 二分更新为什么保住上下界？</p>
+<p>若 m²&lt;2，√2 在中点右边；若 m²&gt;2，则在左边。选择你认为应当保留的一半：</p>
+<div class="choices" role="group" aria-label="预测下一步保留区间"><button id="left" aria-pressed="false">保留左半 [L,m]</button><button id="right" aria-pressed="false">保留右半 [m,U]</button></div>
+<div class="row"><button id="reveal" class="primary" disabled>核对平方，完成这一步</button><button id="reset">重置本题</button></div>
+<p id="status" class="message" role="status" aria-live="polite">先选择一半，再核对；当前中点的平方尚未揭晓。</p>
+<p class="note">一次最多探索 80 步。选择错误时会显示反驳，再按正确比较保留区间；错误猜测不改变数学规则。</p>
+<h2 class="full">③ 用一句话解释</h2><label for="explain">为什么平方比较能保住 √2？区间半宽为什么能控制中点误差？</label><textarea id="explain" placeholder="写出你的理由，再打开提示核对。"></textarea><button id="check">查看自查要点</button><p id="feedback" role="status" aria-live="polite"></p>
+<details><summary>提示 1 · 方向</summary><p>先检查 L、U 都为正，再使用正数平方的严格递增性。</p></details>
+<details><summary>提示 2 · 关键步骤</summary><p>m²&lt;2 时 L&lt;m&lt;√2&lt;U，令 L=m；m²&gt;2 时 L&lt;√2&lt;m&lt;U，令 U=m。两种更新都将宽度减半。</p></details>
+<details><summary>提示 3 · 完整解释</summary><p>初始 1²&lt;2&lt;2²。每次中点都是有理数，不会等于无理数 √2；依据平方比较，更新后仍有 L&lt;√2&lt;U。第 k 步区间宽为 2⁻ᵏ，中点到区间任一位置的距离至多为半宽 2⁻ᵏ⁻¹。只要这个误差界严格小于指定目标，就获得有限步证书，无须把中点当作精确根。</p><p>1/1000 的严格半宽目标首次在第 9 步满足；1/1000000 首次在第 19 步满足。精度提高 1000 倍不需要步数提高 1000 倍。</p></details>
+<p class="note">可在原 Notebook 的 1-2-P1 比较两种精度；此面板与 1-2-T1 为同一道复现任务。</p>
+</section></div><noscript><p>启用 JavaScript 后可逐步选择与核对。即使不运行，折叠提示仍给出完整误差论证。</p></noscript>
+</main><script>
+'use strict';
+(()=>{
+const $=id=>document.getElementById(id);
+let a=1n,b=2n,d=1n,k=0,guess=null;
+function gcd(x,y){while(y){[x,y]=[y,x%y]}return x}
+function fraction(p,q){const g=gcd(p,q);return q/g===1n?String(p/g):`${p/g}/${q/g}`}
+function choice(side){if(k>=80)return;guess=side;for(const s of ['left','right'])$(s).setAttribute('aria-pressed',String(s===side));$('reveal').disabled=false}
+function render(){
+ $('iteration').textContent=String(k);$('interval').textContent=`${fraction(a,d)} < √2 < ${fraction(b,d)}`;
+ $('midpoint').textContent=fraction(a+b,2n*d);$('width').textContent=`1/${d}`;$('radius').textContent=`≤ 1/${2n*d}`;
+ const x=p=>35+(Number(p)/Number(d)-1)*450;
+ $('fixed-band').setAttribute('x1',String(x(a)));$('fixed-band').setAttribute('x2',String(x(b)));$('fixed-mid').setAttribute('cx',String((x(a)+x(b))/2));
+ const target=BigInt($('target').value),met=target<2n*d;
+ $('certificate').dataset.ok=String(met);$('certificate').textContent=`半宽 1/${2n*d} ${met?'<':'≥'} 1/${target}。${met?'这一步已有所需的严格误差保证。':'这个半宽证书尚不足以保证所选严格目标；继续二分。'}`;
+ for(const s of ['left','right']){$(s).disabled=k>=80;$(s).setAttribute('aria-pressed','false')}$('reveal').disabled=true;
+}
+function step(){
+ if(!guess||k>=80)return;
+ const p=a+b,q=2n*d,cmp=p*p-2n*q*q;
+ if(cmp===0n)throw new Error('有理中点不可能平方等于2');
+ const side=cmp<0n?'right':'left',relation=cmp<0n?'<':'>',square=`${p*p}/${q*q}`;
+ const message=`你选${guess==='left'?'左':'右'}半，${guess===side?'判断正确':'应改为'+(side==='left'?'左':'右')+'半'}。刚才 m=${fraction(p,q)}，m²=${square} ${relation} 2。`;
+ if(side==='left'){a*=2n;b=p}else{a=p;b*=2n}d=q;k++;guess=null;
+ render();$('status').textContent=message+` 已保留${side==='left'?'左':'右'}半，完成第 ${k} 步。`+(k===80?'已达探索上限，可以重置再比较。':'请预测下一步。');
+}
+$('left').onclick=()=>choice('left');$('right').onclick=()=>choice('right');$('reveal').onclick=step;$('target').onchange=()=>{const pending=guess;render();if(pending)choice(pending)};
+$('check').onclick=()=>{$('feedback').textContent=$('explain').value.trim()?'自查：说明正数平方递增、更新后两端仍夹住 √2，并由区间半宽推出中点误差界。文字推理请对照三层提示核查。':'请先写出你的解释。'};
+$('reset').onclick=()=>{a=1n;b=2n;d=1n;k=0;guess=null;$('target').value='1000';$('explain').value='';$('feedback').textContent='';for(const el of document.querySelectorAll('details'))el.open=false;render();$('status').textContent='先选择一半，再核对；当前中点的平方尚未揭晓。'};
+render();
+})();
+</script></body></html>
