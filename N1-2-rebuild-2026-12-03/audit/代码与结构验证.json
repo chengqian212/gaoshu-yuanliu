@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "cell": "prediction-width",
+      "blank": "pass",
+      "correct": "pass",
+      "wrong": "rejected"
+    },
+    {
+      "cell": "calc-polygon",
+      "blank": "pass",
+      "correct": "pass",
+      "wrong": "rejected"
+    },
+    {
+      "cell": "prediction-sequences",
+      "blank": "pass",
+      "correct": "pass",
+      "wrong": "rejected"
+    },
+    {
+      "cell": "calc-tail",
+      "blank": "pass",
+      "correct": "pass",
+      "wrong": "rejected"
+    },
+    {
+      "cell": "calc-bisection",
+      "blank": "pass",
+      "correct": "pass",
+      "wrong": "rejected"
+    }
+  ],
+  "boundary_cases": 10,
+  "remote_resource_policy": "pass",
+  "baseline_unchanged": true
+}

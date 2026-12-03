@@ -1,0 +1,75 @@
+{
+  "notebook": "notebook/N1-2_无限接近怎么说清.ipynb",
+  "resources": [
+    {
+      "id": "F1-2-lineage",
+      "type": "image",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/F1-2-lineage.png",
+      "repository_path": "N1-2-rebuild-2026-12-03/assets/F1-2-lineage.png",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "121ebbeff65cad00c7687b00e69b7aa7378d1f2fbc365732ebcf7d67bab7d6af"
+    },
+    {
+      "id": "F1-2a",
+      "type": "image",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/F1-2a.png",
+      "repository_path": "N1-2-rebuild-2026-12-03/assets/F1-2a.png",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "b18387546380fd3078984a4455ffabbebf1952d3f5515dba602a0eb4f1e9468c"
+    },
+    {
+      "id": "F1-2c",
+      "type": "image",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/F1-2c.png",
+      "repository_path": "N1-2-rebuild-2026-12-03/assets/F1-2c.png",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "a17fdc407e0b40207ca0b15c515cb7f2bce8b4b2e9f954fcc0f8d847fba22930"
+    },
+    {
+      "id": "V1-2",
+      "type": "video",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/V1-2.mp4",
+      "repository_path": "N1-2-rebuild-2026-12-03/assets/V1-2.mp4",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "8115362e9335f3809782b0a4e138bbf4deda353ad1b05a160a248a7e19224518"
+    },
+    {
+      "id": "h1-2a",
+      "type": "interactive",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/h1-2a.html",
+      "repository_path": "N1-2-rebuild-2026-12-03/h1-2a.html",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "08ff28b90ddefab3a8f8ab035ce682df73c5a85c54b6eae3e06dbd1491239467"
+    },
+    {
+      "id": "h1-2b",
+      "type": "interactive",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/h1-2b.html",
+      "repository_path": "N1-2-rebuild-2026-12-03/h1-2b.html",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "a451f15a15eda9e9959eb5e81ba9dcb63e073684c1c921095a8e17cb19c97748"
+    },
+    {
+      "id": "h1-2c",
+      "type": "interactive",
+      "storage": "remote",
+      "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/h1-2c.html",
+      "repository_path": "N1-2-rebuild-2026-12-03/h1-2c.html",
+      "version": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+      "status": "uploaded / GET-byte-verified",
+      "sha256": "61bf4ff57b278f340cda890d6267d5cb79c3f851ebee3980661c06d0b041cd26"
+    }
+  ]
+}

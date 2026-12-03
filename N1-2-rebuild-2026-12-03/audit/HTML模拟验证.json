@@ -1,0 +1,17 @@
+[
+  {
+    "panel": "a",
+    "cases": 7,
+    "status": "pass"
+  },
+  {
+    "panel": "b",
+    "cases": 8,
+    "status": "pass"
+  },
+  {
+    "panel": "c",
+    "cases": 7,
+    "status": "pass"
+  }
+]

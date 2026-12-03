@@ -1,0 +1,41 @@
+{
+  "desktop": {
+    "budget": "96边达标且最小",
+    "tail_N27": "n28距离0.1违规",
+    "tail_N28": "距离3/31合格",
+    "bisection_13": "前一步不达标"
+  },
+  "mobile_390x844": [
+    {
+      "panel": "a",
+      "viewport": 390,
+      "body_width": 375,
+      "canvas_width": 317,
+      "textarea": 0
+    },
+    {
+      "panel": "b",
+      "viewport": 390,
+      "body_width": 375,
+      "canvas_width": 317,
+      "textarea": 0
+    },
+    {
+      "panel": "c",
+      "viewport": 390,
+      "body_width": 375,
+      "canvas_width": 317,
+      "textarea": 0
+    }
+  ],
+  "reader": {
+    "loaded_images": 7,
+    "remote_artwork": 3,
+    "python_figure_outputs": 4,
+    "math_containers": 103,
+    "math_errors": 0,
+    "video_readyState": 4,
+    "video_duration": 34.666667
+  },
+  "fix": "窄屏Canvas内文字较小，为3个模型加入15px动态DOM数据说明；不改数学规则，22项模拟复核通过。"
+}

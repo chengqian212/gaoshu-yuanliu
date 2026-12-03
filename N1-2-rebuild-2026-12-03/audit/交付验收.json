@@ -1,0 +1,10 @@
+{
+  "archive": "N1-2_七阶段重制_完整包.zip",
+  "bytes": 854950,
+  "fresh_extract": "pass",
+  "notebook_format": "pass",
+  "source_identity": "pass",
+  "images": 3,
+  "html": 3,
+  "execution_evidence": "整本执行结果.json，干净内核；提取后编译与身份核对，无内容变化"
+}

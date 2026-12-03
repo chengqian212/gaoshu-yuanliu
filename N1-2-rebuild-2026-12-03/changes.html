@@ -1,0 +1,537 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>N1-2具体改动与阶段审核</title><style>body{max-width:1150px;margin:35px auto;padding:0 24px;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;color:#18344c}a{color:#087f85}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d7e2ea;padding:10px;vertical-align:top}th{background:#edf5f8}h1,h2,h3{line-height:1.5}</style><h1 id="N1-2%EF%BC%9A%E4%B9%8B%E5%89%8D%E4%BF%AE%E8%AE%A2%E7%89%88%E4%B8%8E%E4%B8%83%E9%98%B6%E6%AE%B5%E9%87%8D%E5%88%B6%E7%89%88">N1-2&#65306;&#20043;&#21069;&#20462;&#35746;&#29256;&#19982;&#19971;&#38454;&#27573;&#37325;&#21046;&#29256;<a class="anchor-link" href="#N1-2%EF%BC%9A%E4%B9%8B%E5%89%8D%E4%BF%AE%E8%AE%A2%E7%89%88%E4%B8%8E%E4%B8%83%E9%98%B6%E6%AE%B5%E9%87%8D%E5%88%B6%E7%89%88">&#182;</a></h1><p><a href="compare.html">打开左右Notebook对比</a> · <a href="reader.html">阅读新版</a> · <a href="N1-2_%E6%97%A0%E9%99%90%E6%8E%A5%E8%BF%91%E6%80%8E%E4%B9%88%E8%AF%B4%E6%B8%85.ipynb">下载Notebook</a></p>
+<p>左栏是本次任务开始时保存的“之前修订版”，右栏为本次重制；不是最早原稿与昨天修订版。旧稿及其资源快照保留，SHA256见基线校验。</p>
+<table>
+<thead>
+<tr>
+  <th>比较项</th>
+  <th>之前修订版</th>
+  <th>七阶段重制版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>开场</td>
+  <td>直接讲极限的尾部保证</td>
+  <td>两份近似报告谁更可信，先建立疑问</td>
+</tr>
+<tr>
+  <td>历史行动</td>
+  <td>人物概述后迅速上公式</td>
+  <td>阿基米德倍增多边形；柯西辨析量在减小，来源可定位</td>
+</tr>
+<tr>
+  <td>思维实验</td>
+  <td>各一问，部分已在前文揭晓</td>
+  <td>三个具体情境、各三问、独立记录格，解释放后面</td>
+</tr>
+<tr>
+  <td>预测</td>
+  <td>1道0/1题，和E重复</td>
+  <td>2道不同预判：宽度比例、交替是否可以趋近</td>
+</tr>
+<tr>
+  <td>核心计算</td>
+  <td>打印数值后填写同一数值</td>
+  <td>选最小预算、挑战违规后项、决定最少步数</td>
+</tr>
+<tr>
+  <td>Python图形</td>
+  <td>无</td>
+  <td>4组实际运行图：上下界/三列对照/阈值/误差证书</td>
+</tr>
+<tr>
+  <td>代码</td>
+  <td>普通计算简短，但仍有3个长HTML格</td>
+  <td>共7个Python格，公共准备集中；HTML只独立运行链接</td>
+</tr>
+<tr>
+  <td>反馈</td>
+  <td>通过/需修改＋题号</td>
+  <td>指出违规位置、距离、边数预算或步骤是否多余</td>
+</tr>
+<tr>
+  <td>图注</td>
+  <td>泛指“辨认对象”等</td>
+  <td>多边形、误差与项值分别说明，图下接回公式</td>
+</tr>
+<tr>
+  <td>视频</td>
+  <td>文末回放旧短片</td>
+  <td>34.667秒Manim，订规则之后比较“回来”与“始终在”</td>
+</tr>
+<tr>
+  <td>条件对照</td>
+  <td>两列表</td>
+  <td>条件→漏洞→本节具体例子三列</td>
+</tr>
+<tr>
+  <td>先修</td>
+  <td>上取整直接出现</td>
+  <td>ε、N、上取整首次使用时说明</td>
+</tr>
+<tr>
+  <td>找漏洞</td>
+  <td>与E3重复的前一万项例</td>
+  <td>审查“只找到偶数好项”的量词偷换，解释题再综合</td>
+</tr>
+<tr>
+  <td>前沿卡</td>
+  <td>已完成的自然三卡</td>
+  <td>保留其深度，接回新版实验和编号，进一步顺句</td>
+</tr>
+<tr>
+  <td>最终资源</td>
+  <td>HTML源码内置、本地相对图片视频</td>
+  <td>PNG/视频GitHub远程URL，HTML可点击运行页面</td>
+</tr>
+</tbody>
+</table>
+<h2 id="%E4%B8%83%E9%98%B6%E6%AE%B5%E8%BF%87%E7%A8%8B">&#19971;&#38454;&#27573;&#36807;&#31243;<a class="anchor-link" href="#%E4%B8%83%E9%98%B6%E6%AE%B5%E8%BF%87%E7%A8%8B">&#182;</a></h2><h3 id="%E9%98%B6%E6%AE%B51">&#38454;&#27573;1<a class="anchor-link" href="#%E9%98%B6%E6%AE%B51">&#182;</a></h3><p><a href="audit/%E9%98%B6%E6%AE%B51_%E6%96%B9%E6%A1%88%E4%B8%8E%E5%AE%A1%E6%A0%B8.md">完整审核记录</a></p>
+<h1 id="%E9%98%B6%E6%AE%B5%E4%B8%80%EF%BC%9AN1-2%E6%96%B9%E6%A1%88%E3%80%81%E6%A0%B7%E4%BE%8B%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BF%AE%E5%A4%8D">&#38454;&#27573;&#19968;&#65306;N1-2&#26041;&#26696;&#12289;&#26679;&#20363;&#27604;&#36739;&#19982;&#20462;&#22797;<a class="anchor-link" href="#%E9%98%B6%E6%AE%B5%E4%B8%80%EF%BC%9AN1-2%E6%96%B9%E6%A1%88%E3%80%81%E6%A0%B7%E4%BE%8B%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BF%AE%E5%A4%8D">&#182;</a></h1><p>日期：2026-12-03。模式：完整重制并发布。之前修订版已快照，hash见基线校验.json；不改原稿。发布目标chengqian212/gaoshu-yuanliu，独立目录N1-2-rebuild-2026-12-03，保留现有N1-2。</p>
+<h2 id="%E6%9C%AC%E8%8A%82%E6%96%B9%E6%A1%88">&#26412;&#33410;&#26041;&#26696;<a class="anchor-link" href="#%E6%9C%AC%E8%8A%82%E6%96%B9%E6%A1%88">&#182;</a></h2><ul>
+<li>读者：高中数学，会三角函数、绝对值与数列；只需回顾N1-1“对象要说明规则”，不使用导数、积分或已学极限。</li>
+<li>主题：近似需要怎样的保证？主线“用上下界约束误差→反例拆开越来越近与收敛→任意误差与全部尾部”。</li>
+<li>阅读收获：说明误差带、阈值与量词顺序；区分误差减小、反复返回和整个尾部达标；给出一个可证明合格的阈值。</li>
+<li>第一幕：阿基米德《圆的度量》命题3的内外多边形和96边形。用现代三角函数复现周长/直径的两界，不冒称古人用正弦计算。E1先猜轮廓；Y1预测边数加倍时区间宽度；C6从有限边数候选里选择最省步骤的达标方案，Python显示几何与区间图。</li>
+<li>第二幕：柯西1821年p26的辨析：不断减小不等于可小于任意给定量。他用外切多边形面积为例；本文用现代数列比较“误差留有下限”与“交替但趋近”。E2先分类；Y2先猜不单调能否趋近，Python画三种误差，不先讲答案。</li>
+<li>第三幕：允许反复进出误差带的反例逼出“此后全部”。E3在有限观察与无限保证之间作判断；引入ε、N与现代定义。C2输入阈值，让程序给合格/违规后项及图形；用分式证明整个尾部。C5将保证用于二分，选择达到误差目标的最少步数，而非抄打印的半宽。</li>
+<li>关键知识：数列记号、误差绝对值、任意精度、先ε后N、所有n&gt;N、阈值证明。唯一性作短推理；有界、保号和子数列留折叠补充，不新增训练。完备性只定位N1-6，不在此提前证明。</li>
+<li>不展开：芝诺悖论的哲学史、牛顿流数/贝克莱争论（留N1-3）、一般极限运算、深度网络或形式化证明技术。</li>
+<li>学生任务：3个E活动、2个Y预测、3个C核心、3个G操作观察、Q6构造/修补、J1综合解释；保留稳定ID，新增Y6用于第二幕预测，避免复用旧ID改变含义。前沿P1—P3各3步探索。</li>
+<li>Python：首格公共准备；三个核心计算+一格分类作图，普通任务只改参数/数据，不从零编程；绘图结果实际输出。反馈指出违规项/区间或步数不足，不只有题号。</li>
+<li>HTML：1入口“割圆与误差预算”+2深入“尾部挑战”“二分证书”；不同操作而非同一种滑块模板；只收数值/数据。最终只放Pages运行链接。</li>
+<li>PNG：F1-2a内外多边形对象图、F1-2cε–N尾部标注、F1-2问题谱系；全部说明所支撑关系及原始文献位置/年份。</li>
+<li>视频：Manim 36秒，“反复回来≠此后都在”，比较趋近振荡与反复离开；安排在第三幕反例处。</li>
+<li>前沿卡：沿用已改好并自然衔接的Arb误差区间、可计算定号、浮点尾项三主题；更新第一卡从周长界过渡二分。保留2—3步、具体状态、原始文献和折叠依据。</li>
+<li>最终Notebook：远程图片/video URL直接显示；HTML为运行链接，无资源源码/base64/本地路径。计算图为Python正常输出，允许保留。</li>
+</ul>
+<h2 id="%E6%9D%A5%E6%BA%90%E6%A0%B8%E6%9F%A5">&#26469;&#28304;&#26680;&#26597;<a class="anchor-link" href="#%E6%9D%A5%E6%BA%90%E6%A0%B8%E6%9F%A5">&#182;</a></h2><ol>
+<li>阿基米德《圆的度量》命题3，Heath1897译本pp91—98：<a href="https://geometor.github.io/archimedes/measurement_of_a_circle/prop_03.html">https://geometor.github.io/archimedes/measurement_of_a_circle/prop_03.html</a> 。2026-12-03读原作译文在线重排；内外96边形及3+10/71&lt;π&lt;3+1/7为原结论，正弦公式为现代教学复现，不虚构传承。</li>
+<li>柯西《分析教程》1821 p26，ETH扫描及OCR：<a href="https://www.e-rara.ch/zut/content/pagetext/8442846">https://www.e-rara.ch/zut/content/pagetext/8442846</a> 。读取其“constamment/indéfiniment”与外切面积例；本节现代数列及ε–N重述不称柯西原文。</li>
+<li>欧几里得X.1：<a href="https://mathcs.clarku.edu/~djoyce/elements/bookX/propX1.html">https://mathcs.clarku.edu/~djoyce/elements/bookX/propX1.html</a> ，作为余量缩小的补充，不强写成阿基米德直接援引证据。</li>
+<li>前沿：Johansson arXiv1611.02831；Brattka–Gherardi arXiv0905.4685 §6；Goldberg1991官方再版Rounding Error。已核网页与原论文概要；复杂分类只要求读懂问题，不声称复现完整结果。</li>
+<li>同济第一章第二节用于现代定义和四性质内部核准；不在学生正文加入编写对齐说明。</li>
+</ol>
+<h2 id="%E4%B8%8EN1-1%E9%80%90%E9%A1%B9%E5%AF%B9%E6%AF%94%E3%80%81%E5%AE%A1%E6%A0%B8%E4%B8%8E%E4%BF%AE%E5%A4%8D">&#19982;N1-1&#36880;&#39033;&#23545;&#27604;&#12289;&#23457;&#26680;&#19982;&#20462;&#22797;<a class="anchor-link" href="#%E4%B8%8EN1-1%E9%80%90%E9%A1%B9%E5%AF%B9%E6%AF%94%E3%80%81%E5%AE%A1%E6%A0%B8%E4%B8%8E%E4%BF%AE%E5%A4%8D">&#182;</a></h2><table>
+<thead>
+<tr>
+  <th>项</th>
+  <th>N1-1位置/做法</th>
+  <th>初方案问题及集中修复</th>
+  <th>定向复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>开场</td>
+  <td>c02“教材顺序是反的”具体矛盾</td>
+  <td>不再开头直接宣布极限定义，改为两个近似值谁更可信</td>
+  <td>开场只点明误差保证的收获，不揭预测题</td>
+</tr>
+<tr>
+  <td>主线</td>
+  <td>五稿反例推动改写</td>
+  <td>原N1-2有二分但故事断开，改为同一误差保证任务</td>
+  <td>三幕有明确前问后答</td>
+</tr>
+<tr>
+  <td>人物</td>
+  <td>c10拨弦、c18傅里叶行动</td>
+  <td>阿基米德操作倍增边数、柯西审视不断减小，区别原史料与现代实验</td>
+  <td>具备方法和反例，不仅报名字</td>
+</tr>
+<tr>
+  <td>转折</td>
+  <td>折线→级数→任意规则</td>
+  <td>几何能包围→一般数列未必→统一尾部保证</td>
+  <td>转场的未解决问题已写明</td>
+</tr>
+<tr>
+  <td>取舍</td>
+  <td>定义身份贯穿</td>
+  <td>不抄积分等先修跳跃；不纳入牛顿/贝克莱长史</td>
+  <td>高中知识即可进入</td>
+</tr>
+<tr>
+  <td>参与</td>
+  <td>E/Y/C/J穿插</td>
+  <td>修复旧稿E2/E3先揭答案、E3/Q6重复；Q6改为修补一个错误证明</td>
+  <td>E在相关答案前，题目功能分开</td>
+</tr>
+<tr>
+  <td>素材</td>
+  <td>判定/拨弦/显微镜不同操作</td>
+  <td>三个面板分为预算选择/违规挑战/证书构造；Python承担主计算和图形</td>
+  <td>素材无重复填数任务</td>
+</tr>
+<tr>
+  <td>前沿</td>
+  <td>完整P卡历史/问题与小步</td>
+  <td>保留当前3卡及自然文风，不沿用样例4张/生硬标签</td>
+  <td>各有正文起点与原始依据</td>
+</tr>
+</tbody>
+</table>
+<p>阶段审核结论：集中修复后通过，进入初稿。素材和发布尚未验收，不作成品通过结论。</p>
+<h3 id="%E9%98%B6%E6%AE%B52">&#38454;&#27573;2<a class="anchor-link" href="#%E9%98%B6%E6%AE%B52">&#182;</a></h3><p><a href="audit/%E9%98%B6%E6%AE%B52_%E5%88%9D%E7%A8%BF%E5%AE%A1%E6%A0%B8.md">完整审核记录</a></p>
+<h1 id="%E9%98%B6%E6%AE%B5%E4%BA%8C%EF%BC%9A%E5%AE%8C%E6%95%B4%E5%88%9D%E7%A8%BF%E5%AE%A1%E6%A0%B8%E4%B8%8E%E9%9B%86%E4%B8%AD%E4%BF%AE%E5%A4%8D">&#38454;&#27573;&#20108;&#65306;&#23436;&#25972;&#21021;&#31295;&#23457;&#26680;&#19982;&#38598;&#20013;&#20462;&#22797;<a class="anchor-link" href="#%E9%98%B6%E6%AE%B5%E4%BA%8C%EF%BC%9A%E5%AE%8C%E6%95%B4%E5%88%9D%E7%A8%BF%E5%AE%A1%E6%A0%B8%E4%B8%8E%E9%9B%86%E4%B8%AD%E4%BF%AE%E5%A4%8D">&#182;</a></h1><p>交付：build_unit.py与生成Notebook（48格、7个Python格），按稳定cell_id定位。参考N1-1的c02—c40；具体对应如下。</p>
+<table>
+<thead>
+<tr>
+  <th>比较项</th>
+  <th>样例位置及做法</th>
+  <th>本稿证据、问题与修改</th>
+  <th>复核结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>开场</td>
+  <td>c02具体矛盾</td>
+  <td>opening两份近似报告，避免直接背定义</td>
+  <td>已达到；收获明确、不揭Y答案</td>
+</tr>
+<tr>
+  <td>行动</td>
+  <td>c10拨弦/c18合成</td>
+  <td>act-1倍增多边形，act-2柯西辨析面积减小</td>
+  <td>已达到；标明现代面积复现不是原古代计算</td>
+</tr>
+<tr>
+  <td>认识</td>
+  <td>旧式子观遇到反例</td>
+  <td>polygon-result→act-2→sequences-explain，区别几何保证与一般趋近</td>
+  <td>已达到</td>
+</tr>
+<tr>
+  <td>节奏</td>
+  <td>E→实验→解释</td>
+  <td>e1/e2/e3置于相应解释前；Y6/Y7在运行前</td>
+  <td>修复旧稿答案提前，保留具体停止要求</td>
+</tr>
+<tr>
+  <td>思维实验</td>
+  <td>黑箱/拨弦多问</td>
+  <td>e1像与精度、e2三种走法、e3订规则，各3问且有判断格</td>
+  <td>已达到，E不退化复述</td>
+</tr>
+<tr>
+  <td>预测</td>
+  <td>Y1/Y2/Y3不同预判</td>
+  <td>Y6宽度比例、Y7交替是否可收敛；与E不问同一句</td>
+  <td>已达到，数量差异合理</td>
+</tr>
+<tr>
+  <td>核心</td>
+  <td>C1—C4回应故事</td>
+  <td>C7预算最小值、C2违规项、C8精度/步数，完整代码下仍需判断</td>
+  <td>无需从零编程为当前要求，合理差异</td>
+</tr>
+<tr>
+  <td>先修</td>
+  <td>不沿用积分/延拓跳跃</td>
+  <td>polygon-geometry说明每个面积量；definition解释ε、N；proof-tail解释上取整</td>
+  <td>已修复符号先用后讲；使用高中正平方根，完备性定位N1-6</td>
+</tr>
+<tr>
+  <td>提示</td>
+  <td>三层折叠与代码</td>
+  <td>hint-c7/c2/c8分别方向、步骤、完整答案与理由</td>
+  <td>已达到；最终渲染另验</td>
+</tr>
+<tr>
+  <td>去重</td>
+  <td>Q系列与J</td>
+  <td>Q7修补量词偷换，J1双反例综合；E3是先判断，Q7是读后审论证</td>
+  <td>与旧E3/Q6完全重复区分</td>
+</tr>
+<tr>
+  <td>条件表</td>
+  <td>定义→漏洞→幕次</td>
+  <td>conditions三列，逐行指回甲/丙和C2</td>
+  <td>已达到</td>
+</tr>
+<tr>
+  <td>前沿</td>
+  <td>完整P卡</td>
+  <td>frontier-1/2/3保留三步、来源、难度，更新C8链接</td>
+  <td>已达到；初稿发现“已有实现与公开的方法说明”碎片句，改为“Arb已经实现…”</td>
+</tr>
+</tbody>
+</table>
+<p>数学复核：C7面积宽度按几何不等式；C2首个后项误差3/(N+3)且严格小于epsilon，默认最早N=28；C8半宽2^(-k-1)，默认13次最少。新题分配C7/C8/Y6/Y7/Q7，不覆盖旧题含义。全文不把图上全部点通过当成无限证明。</p>
+<p>素材方案已给到：第一图半径/中心角/两种三角形；第二图误差带、N与解析上界；谱系图列原作题名/年份和教学箭头。交互、视频见阶段3方案。阶段结论：初稿审核集中修复后通过，进入素材制作；尚不宣称资源或成品可用。</p>
+<h3 id="%E9%98%B6%E6%AE%B53">&#38454;&#27573;3<a class="anchor-link" href="#%E9%98%B6%E6%AE%B53">&#182;</a></h3><p><a href="audit/%E9%98%B6%E6%AE%B53_%E5%AE%A1%E6%A0%B8%E4%B8%8E%E6%AF%94%E8%BE%83.md">完整审核记录</a></p>
+<h1 id="%E9%98%B6%E6%AE%B53%EF%BC%9A%E7%B4%A0%E6%9D%90%E5%88%B6%E4%BD%9C%E4%B8%8E%E5%8A%9F%E8%83%BD%E5%AE%A1%E6%A0%B8">&#38454;&#27573;3&#65306;&#32032;&#26448;&#21046;&#20316;&#19982;&#21151;&#33021;&#23457;&#26680;<a class="anchor-link" href="#%E9%98%B6%E6%AE%B53%EF%BC%9A%E7%B4%A0%E6%9D%90%E5%88%B6%E4%BD%9C%E4%B8%8E%E5%8A%9F%E8%83%BD%E5%AE%A1%E6%A0%B8">&#182;</a></h1><table>
+<thead>
+<tr>
+  <th>比较项</th>
+  <th>N1-1证据</th>
+  <th>本节位置与做法</th>
+  <th>修改/定向复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>初始化</td>
+  <td>N1-1 c01集中准备</td>
+  <td>setup集中导入/检查；7个代码格，其中4格输出图形</td>
+  <td>旧每题初始化已去除；HTML仅外链</td>
+</tr>
+<tr>
+  <td>输出</td>
+  <td>c16/c22/c24/c32绘图</td>
+  <td>prediction-width、prediction-sequences、calc-tail、calc-bisection实跑4图</td>
+  <td>整本执行结果.json：7格无异常</td>
+</tr>
+<tr>
+  <td>任务</td>
+  <td>运行前预测再解释</td>
+  <td>Y6/Y7先填guess；C7最小预算、C2证伪、C8最少步数</td>
+  <td>5题空白/正确/错误及10个边界用例通过</td>
+</tr>
+<tr>
+  <td>图形</td>
+  <td>弦/级数同条件对照</td>
+  <td>F1-2a同圆半径；尾部图统一ε；二分用半宽</td>
+  <td>逐图看实际PNG，修复xₙ字体缺字为x_n</td>
+</tr>
+<tr>
+  <td>反馈</td>
+  <td>用例及期望值</td>
+  <td>C2指出违规n与精确距离；C7区别超预算/不最省；C8提示多做一步</td>
+  <td>不是只报题号</td>
+</tr>
+<tr>
+  <td>交互</td>
+  <td>三模型操作不同</td>
+  <td>a预算+显示缩放，b解析违规挑战，c步进证书</td>
+  <td>HTML模拟22项通过</td>
+</tr>
+<tr>
+  <td>边界</td>
+  <td>有条件的比较</td>
+  <td>N27等号失败、N28成功；C8 12/13/14分别不足/最小/多余</td>
+  <td>额外发现0.001下192边其实合格，题面改用0.0001预算不足</td>
+</tr>
+<tr>
+  <td>揭晓</td>
+  <td>先不要运行</td>
+  <td>输入初始空白；面板不提前报最优值</td>
+  <td>空白检查及重置测试通过</td>
+</tr>
+<tr>
+  <td>图片</td>
+  <td>具体图形支撑正文</td>
+  <td>3PNG：多边形、误差尾部、文献谱系</td>
+  <td>保留PNG源程序make_assets.py</td>
+</tr>
+<tr>
+  <td>视频</td>
+  <td>方波逐项增加</td>
+  <td>Manim乙/丙同误差尺度、N28及解析后项</td>
+  <td>先查末帧再渲染，实长34.667秒/854×480/15fps，34秒段非静帧</td>
+</tr>
+</tbody>
+</table>
+<p>通过。网页功能模拟与本地真实浏览器分别记录，不冒充发布后实测。</p>
+<h3 id="%E9%98%B6%E6%AE%B54">&#38454;&#27573;4<a class="anchor-link" href="#%E9%98%B6%E6%AE%B54">&#182;</a></h3><p><a href="audit/%E9%98%B6%E6%AE%B54_%E5%AE%A1%E6%A0%B8%E4%B8%8E%E6%AF%94%E8%BE%83.md">完整审核记录</a></p>
+<h1 id="%E9%98%B6%E6%AE%B54%EF%BC%9A%E6%95%B4%E5%90%88%E4%B8%8E%E5%9B%BE%E6%96%87%E8%A1%94%E6%8E%A5%E5%AE%A1%E6%A0%B8">&#38454;&#27573;4&#65306;&#25972;&#21512;&#19982;&#22270;&#25991;&#34900;&#25509;&#23457;&#26680;<a class="anchor-link" href="#%E9%98%B6%E6%AE%B54%EF%BC%9A%E6%95%B4%E5%90%88%E4%B8%8E%E5%9B%BE%E6%96%87%E8%A1%94%E6%8E%A5%E5%AE%A1%E6%A0%B8">&#182;</a></h1><table>
+<thead>
+<tr>
+  <th>比较项</th>
+  <th>N1-1证据</th>
+  <th>本节位置与做法</th>
+  <th>修改/定向复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>插入位置</td>
+  <td>方波尖角处视频</td>
+  <td>video在E3订规则之后、definition之前</td>
+  <td>素材在认识转折处，非文末回放</td>
+</tr>
+<tr>
+  <td>操作引导</td>
+  <td>c16运行后看拐角</td>
+  <td>C7选择允许值、C2输入阈值、C8steps与answer分开</td>
+  <td>具体指明参数/对象/输出</td>
+</tr>
+<tr>
+  <td>对象对应</td>
+  <td>公式与弦图相连</td>
+  <td>多边形图与L/U；尾部项值图和距离图分别说明</td>
+  <td>修复把多边形笼统叫三角形的图注</td>
+</tr>
+<tr>
+  <td>图注</td>
+  <td>看图想一想</td>
+  <td>figure-polygon/figure-tail/lineage说明具体关系</td>
+  <td>阶段4_表达对照审核.json记录3处实际改写</td>
+</tr>
+<tr>
+  <td>输出解释</td>
+  <td>合成/采样后说明</td>
+  <td>polygon-result、sequences-explain、proof-tail分别接回误差保证</td>
+  <td>不以输出取代解释</td>
+</tr>
+<tr>
+  <td>条件一致</td>
+  <td>多参数共同尺度</td>
+  <td>Python/HTML同面积公式、相同乙列、相同半宽规则</td>
+  <td>符号与阈值反馈在浏览器核对</td>
+</tr>
+<tr>
+  <td>观察证明</td>
+  <td>样本与一般规则</td>
+  <td>proof-tail分式管无限尾部；HTMLb按解析规则构造违规项</td>
+  <td>网页64点仅图示，不以图示判全部</td>
+</tr>
+<tr>
+  <td>作答入口</td>
+  <td>我的判断</td>
+  <td>e1/e2/e3后有独立判断格，J1有记录位置；提示折叠</td>
+  <td>Python点击运行，HTML只数字且无textarea</td>
+</tr>
+<tr>
+  <td>回扣</td>
+  <td>定义域身份</td>
+  <td>conditions逐行回到甲/丙/C2，报告回应opening</td>
+  <td>本地阅读版7图全部加载，103公式无错误</td>
+</tr>
+</tbody>
+</table>
+<p>通过。实际调用chatgpt-comparison-detection方法审素材相关文字，修复3处；真实渲染/视频元数据/图形已核验。</p>
+<h3 id="%E9%98%B6%E6%AE%B55">&#38454;&#27573;5<a class="anchor-link" href="#%E9%98%B6%E6%AE%B55">&#182;</a></h3><p><a href="audit/%E9%98%B6%E6%AE%B55_%E5%AE%A1%E6%A0%B8%E4%B8%8E%E6%AF%94%E8%BE%83.md">完整审核记录</a></p>
+<h1 id="%E9%98%B6%E6%AE%B55%EF%BC%9A%E8%A1%A8%E8%BE%BE%E4%B8%8E%E6%95%B4%E4%BD%93%E9%98%85%E8%AF%BB%E5%AE%A1%E6%A0%B8">&#38454;&#27573;5&#65306;&#34920;&#36798;&#19982;&#25972;&#20307;&#38405;&#35835;&#23457;&#26680;<a class="anchor-link" href="#%E9%98%B6%E6%AE%B55%EF%BC%9A%E8%A1%A8%E8%BE%BE%E4%B8%8E%E6%95%B4%E4%BD%93%E9%98%85%E8%AF%BB%E5%AE%A1%E6%A0%B8">&#182;</a></h1><table>
+<thead>
+<tr>
+  <th>比较项</th>
+  <th>N1-1证据</th>
+  <th>本节位置与做法</th>
+  <th>修改/定向复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>标题</td>
+  <td>拨一根弦/尖角会消失吗</td>
+  <td>“给两道边界”“一直减小”“订规则”</td>
+  <td>具体问题代替抽象报告栏目</td>
+</tr>
+<tr>
+  <td>语气</td>
+  <td>主体行动推动</td>
+  <td>阿基米德倍增边数、柯西辨析外切面积</td>
+  <td>去“暂不复刻”制作口吻；不虚构心理或生平</td>
+</tr>
+<tr>
+  <td>转场</td>
+  <td>旧观点受反例挑战</td>
+  <td>两界→一般数列→必须整个尾部→停止条件</td>
+  <td>全过程顺读，不靠后文答案补先修</td>
+</tr>
+<tr>
+  <td>提问</td>
+  <td>情境判断再揭晓</td>
+  <td>E1预算/E2分类/E3订规则各不同；Y6/Y7晚于题面早于结果</td>
+  <td>无E/Q相同问句，Q7改为审错误证明</td>
+</tr>
+<tr>
+  <td>解释</td>
+  <td>说明为何改变认识</td>
+  <td>分式最大误差、几何包含和半宽证明</td>
+  <td>保留准确术语与严格不等号</td>
+</tr>
+<tr>
+  <td>图注反馈</td>
+  <td>当前数学现象</td>
+  <td>输出与字幕明确对象，不使用“原有素材”等词</td>
+  <td>已复查阶段4改文与HTML动态数据说明</td>
+</tr>
+<tr>
+  <td>前沿</td>
+  <td>完整P卡问题延续</td>
+  <td>三卡自然开场、具体进展、3步探索与原始依据</td>
+  <td>进一步修复Arb状态碎片句，C8引用同步</td>
+</tr>
+<tr>
+  <td>重复篇幅</td>
+  <td>各段推进认识</td>
+  <td>故事主文约1211个汉字；题面/卡片/可选证明另计</td>
+  <td>不为长度删推理；可选性质折叠</td>
+</tr>
+</tbody>
+</table>
+<p>通过。按chatgpt-comparison-detection再次完整顺读全部学生文字（含卡片、提示、反馈），3处实际改写与复核见阶段5_表达对照审核.json。表达风险由中降到低，非作者身份鉴定。</p>
+<h3 id="%E9%98%B6%E6%AE%B56">&#38454;&#27573;6<a class="anchor-link" href="#%E9%98%B6%E6%AE%B56">&#182;</a></h3><p><a href="audit/%E9%98%B6%E6%AE%B56_%E5%AE%A1%E6%A0%B8%E4%B8%8E%E6%AF%94%E8%BE%83.md">完整审核记录</a></p>
+<h1 id="%E9%98%B6%E6%AE%B56%EF%BC%9A%E6%A0%BC%E5%BC%8F%E4%B8%8E%E6%9C%AC%E5%9C%B0%E4%BA%A4%E4%BB%98%E9%AA%8C%E6%94%B6">&#38454;&#27573;6&#65306;&#26684;&#24335;&#19982;&#26412;&#22320;&#20132;&#20184;&#39564;&#25910;<a class="anchor-link" href="#%E9%98%B6%E6%AE%B56%EF%BC%9A%E6%A0%BC%E5%BC%8F%E4%B8%8E%E6%9C%AC%E5%9C%B0%E4%BA%A4%E4%BB%98%E9%AA%8C%E6%94%B6">&#182;</a></h1><table>
+<thead>
+<tr>
+  <th>比较项</th>
+  <th>N1-1证据</th>
+  <th>本节位置与做法</th>
+  <th>修改/定向复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>标题标识</td>
+  <td>### 🧠与题号</td>
+  <td>E1—E3三级标题，Y/C/Q/J/G/P稳定映射</td>
+  <td>问题登记16项；改变题意分配新ID</td>
+</tr>
+<tr>
+  <td>提示答案</td>
+  <td>三层折叠</td>
+  <td>3组核心三层提示，E/J/P自查折叠</td>
+  <td>渲染展开另以浏览器检查</td>
+</tr>
+<tr>
+  <td>公式图片</td>
+  <td>真实可读PNG</td>
+  <td>3张PNG已逐图查看，4组运行输出实际显示</td>
+  <td>MathJax 103容器、0错误；中文缺字已修</td>
+</tr>
+<tr>
+  <td>布局</td>
+  <td>阅读代码分开</td>
+  <td>首准备格可展开，普通计算默认显示，HTML只链接</td>
+  <td>390×844无横向溢出；窄屏补15px动态DOM数据说明</td>
+</tr>
+<tr>
+  <td>运行</td>
+  <td>首准备格后执行</td>
+  <td>nbclient干净内核48格/7代码/4图/0异常</td>
+  <td>非旧缓存，记录2.8秒执行</td>
+</tr>
+<tr>
+  <td>初始</td>
+  <td>空白与反馈</td>
+  <td>5个数据任务初始None，空白/正确/错误+10边界</td>
+  <td>数值成功与解释自查分开</td>
+</tr>
+<tr>
+  <td>资源</td>
+  <td>新要求覆盖旧样例</td>
+  <td>Notebook源码无HTML_SOURCE/srcdoc/iframe/read_text/base64/附件，媒体https</td>
+  <td>计算自产PNG输出允许；远端待阶段7</td>
+</tr>
+<tr>
+  <td>完整包</td>
+  <td>迁移后可用</td>
+  <td>正式单元目录及资源/源码/登记/记录，解压后检查</td>
+  <td>发布前打包及新目录验证见交付验收.json</td>
+</tr>
+<tr>
+  <td>完成认定</td>
+  <td>统计自动题</td>
+  <td>只统计Y6/C7/Y7/C2/C8，思考/前沿不伪报自动通过</td>
+  <td>范围：本地Jupyter内核与HTML阅读版；未声称Bohrium专有前端实测</td>
+</tr>
+</tbody>
+</table>
+<p>本地交付通过；线上资源与GitHub最终版本待阶段七，不提前标发布完成。</p>
+<h2 id="%E9%AA%8C%E8%AF%81%E8%8C%83%E5%9B%B4">&#39564;&#35777;&#33539;&#22260;<a class="anchor-link" href="#%E9%AA%8C%E8%AF%81%E8%8C%83%E5%9B%B4">&#182;</a></h2><p>本地Jupyter干净内核、HTML真实浏览器桌面/390像素窄屏、代码与网页模拟分别核验。图片与视频/HTML发布后的真实可用性在阶段七单独记录。Bohrium等专有Notebook前端未冒称已实测。</p>
+</html>

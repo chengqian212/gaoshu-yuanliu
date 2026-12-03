@@ -1,0 +1,65 @@
+[
+  {
+    "path": "assets/F1-2a.png",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/F1-2a.png",
+    "response": "200|image/png",
+    "bytes": 120943,
+    "sha256": "b18387546380fd3078984a4455ffabbebf1952d3f5515dba602a0eb4f1e9468c",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  },
+  {
+    "path": "assets/F1-2c.png",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/F1-2c.png",
+    "response": "200|image/png",
+    "bytes": 87782,
+    "sha256": "a17fdc407e0b40207ca0b15c515cb7f2bce8b4b2e9f954fcc0f8d847fba22930",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  },
+  {
+    "path": "assets/F1-2-lineage.png",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/F1-2-lineage.png",
+    "response": "200|image/png",
+    "bytes": 105874,
+    "sha256": "121ebbeff65cad00c7687b00e69b7aa7378d1f2fbc365732ebcf7d67bab7d6af",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  },
+  {
+    "path": "assets/V1-2.mp4",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/assets/V1-2.mp4",
+    "response": "200|video/mp4",
+    "bytes": 1143334,
+    "sha256": "8115362e9335f3809782b0a4e138bbf4deda353ad1b05a160a248a7e19224518",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  },
+  {
+    "path": "h1-2a.html",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/h1-2a.html",
+    "response": "200|text/html; charset=utf-8",
+    "bytes": 5266,
+    "sha256": "08ff28b90ddefab3a8f8ab035ce682df73c5a85c54b6eae3e06dbd1491239467",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  },
+  {
+    "path": "h1-2b.html",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/h1-2b.html",
+    "response": "200|text/html; charset=utf-8",
+    "bytes": 5314,
+    "sha256": "a451f15a15eda9e9959eb5e81ba9dcb63e073684c1c921095a8e17cb19c97748",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  },
+  {
+    "path": "h1-2c.html",
+    "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/h1-2c.html",
+    "response": "200|text/html; charset=utf-8",
+    "bytes": 5132,
+    "sha256": "61bf4ff57b278f340cda890d6267d5cb79c3f851ebee3980661c06d0b041cd26",
+    "matches_local": true,
+    "transport": "system curl with normal certificate validation"
+  }
+]
