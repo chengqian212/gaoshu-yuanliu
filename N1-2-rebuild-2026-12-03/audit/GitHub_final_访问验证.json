@@ -13,8 +13,8 @@
     "path": "reader.html",
     "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/reader.html",
     "response": "200|text/html; charset=utf-8",
-    "bytes": 553897,
-    "sha256": "ded53d25c6eeda2e62e03db145b248a27fb8aa973f7ef53f1b6c25d7ee32259a",
+    "bytes": 553936,
+    "sha256": "82f135730634e72672c6474dc57c60ad5ff727efe1ba0f36291a0ff1c34a4a7c",
     "matches_local": true,
     "comparison": "UTF-8 content with Git newline normalization",
     "transport": "system curl with normal certificate validation"
@@ -23,8 +23,8 @@
     "path": "changes.html",
     "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/changes.html",
     "response": "200|text/html; charset=utf-8",
-    "bytes": 26504,
-    "sha256": "039e89c6b6e94d96ebad4bb1c80163e6871c4df5c9f85c34fe8822d3b69fb3fd",
+    "bytes": 27007,
+    "sha256": "95b176db723ee53f938071fbf4a58986e0d77297856f650f28151dd818286c77",
     "matches_local": true,
     "comparison": "UTF-8 content with Git newline normalization",
     "transport": "system curl with normal certificate validation"
@@ -33,8 +33,8 @@
     "path": "N1-2_无限接近怎么说清.ipynb",
     "url": "https://chengqian212.github.io/gaoshu-yuanliu/N1-2-rebuild-2026-12-03/N1-2_%E6%97%A0%E9%99%90%E6%8E%A5%E8%BF%91%E6%80%8E%E4%B9%88%E8%AF%B4%E6%B8%85.ipynb",
     "response": "200|application/x-ipynb+json",
-    "bytes": 223378,
-    "sha256": "c1a4371ad29a6d8875180165ce9749d3c4b6c5a1f0b28527c515dfcda07ee1d0",
+    "bytes": 223317,
+    "sha256": "15fdc177db6cc41f6a3d2667e8af6a5239c83626422b228f8475c5f3a4cee589",
     "matches_local": true,
     "comparison": "UTF-8 content with Git newline normalization",
     "transport": "system curl with normal certificate validation"
