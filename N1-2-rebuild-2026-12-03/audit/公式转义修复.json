@@ -1,0 +1,14 @@
+{
+  "fixed_cells": [
+    "act-1",
+    "polygon-geometry",
+    "polygon-result",
+    "act-2",
+    "definition",
+    "hint-c2",
+    "proof-tail",
+    "c8"
+  ],
+  "reason": "发布复检发现生成链路中反斜杠/控制字符损坏，不能仅以MathJax无merror为通过依据。",
+  "checks": "检查Markdown控制字符、已知TeX命令及在线根号/分式/epsilon/上取整的实际渲染；代码与资源不变。"
+}

@@ -7834,7 +7834,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="%E7%AC%AC%E4%B8%80%E5%B9%95%E3%80%80%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%EF%BC%9A%E5%88%AB%E5%8F%AA%E7%BB%99%E5%B0%8F%E6%95%B0%EF%BC%8C%E7%BB%99%E4%B8%A4%E9%81%93%E8%BE%B9%E7%95%8C">第一幕　阿基米德：别只给小数，给两道边界<a class="anchor-link" href="#%E7%AC%AC%E4%B8%80%E5%B9%95%E3%80%80%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%EF%BC%9A%E5%88%AB%E5%8F%AA%E7%BB%99%E5%B0%8F%E6%95%B0%EF%BC%8C%E7%BB%99%E4%B8%A4%E9%81%93%E8%BE%B9%E7%95%8C">¶</a></h2><p>阿基米德在《圆的度量》命题3里，把正多边形放在圆内、圆外，从六边形出发反复平分角，做到96边形。内接周长给下界，外切周长给上界。他得到的不是一个孤零零的小数，而是 $3+10/71&lt;pi&lt;3+1/7$。[史1]</p>
+<h2 id="%E7%AC%AC%E4%B8%80%E5%B9%95%E3%80%80%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%EF%BC%9A%E5%88%AB%E5%8F%AA%E7%BB%99%E5%B0%8F%E6%95%B0%EF%BC%8C%E7%BB%99%E4%B8%A4%E9%81%93%E8%BE%B9%E7%95%8C">第一幕　阿基米德：别只给小数，给两道边界<a class="anchor-link" href="#%E7%AC%AC%E4%B8%80%E5%B9%95%E3%80%80%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%EF%BC%9A%E5%88%AB%E5%8F%AA%E7%BB%99%E5%B0%8F%E6%95%B0%EF%BC%8C%E7%BB%99%E4%B8%A4%E9%81%93%E8%BE%B9%E7%95%8C">¶</a></h2><p>阿基米德在《圆的度量》命题3里，把正多边形放在圆内、圆外，从六边形出发反复平分角，做到96边形。内接周长给下界，外切周长给上界。他得到的不是一个孤零零的小数，而是 $3+10/71&lt;\pi&lt;3+1/7$。[史1]</p>
 <p>跟着他的思路，先把边数加倍。下面用高中三角函数算面积，看看同一种包围办法能告诉我们什么：轮廓越来越像圆，究竟带来了多大的改善？</p>
 </div>
 </div>
@@ -7871,8 +7871,8 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>现在看单位圆（半径1）。内接正 $m$ 边形分成 $m$ 个三角形，两腰为1，夹角 $2pi/m$；面积各为 $sin(2pi/m)/2$。外切多边形分成 $m$ 个高为1、底为 $2	an(pi/m)$ 的三角形。因此
-$$L_m=rac m2sinrac{2pi}{m}&lt;pi&lt;U_m=m	anrac{pi}{m}.$$
+<p>现在看单位圆（半径1）。内接正 $m$ 边形分成 $m$ 个三角形，两腰为1，夹角 $2\pi/m$；面积各为 $\sin(2\pi/m)/2$。外切多边形分成 $m$ 个高为1、底为 $2\tan(\pi/m)$ 的三角形。因此
+$$L_m=\frac m2\sin\frac{2\pi}{m}&lt;\pi&lt;U_m=m\tan\frac{\pi}{m}.$$
 这两个面积与中间的圆面积使用同一单位。用区间中点近似，最远只差半个区间宽。图中蓝色在圆内，橙色在圆外；它们之间的差，比“很像”提供了更多信息。</p>
 </div>
 </div>
@@ -7947,7 +7947,7 @@ $$L_m=rac m2sinrac{2pi}{m}&lt;pi&lt;U_m=m	anrac{pi}{m}.$$
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>图里每条线段都包住 $pi$，边数增加时逐渐缩短。即使轮廓已经看不出差别，区间仍能显示精度的改善。刚才的浮点值帮助观察；包围关系来自几何包含，不能仅凭程序打印“上下界”三个字就认定计算没有舍入误差。</p>
+<p>图里每条线段都包住 $\pi$，边数增加时逐渐缩短。即使轮廓已经看不出差别，区间仍能显示精度的改善。刚才的浮点值帮助观察；包围关系来自几何包含，不能仅凭程序打印“上下界”三个字就认定计算没有舍入误差。</p>
 </div>
 </div>
 </div>
@@ -8042,7 +8042,7 @@ $$L_m=rac m2sinrac{2pi}{m}&lt;pi&lt;U_m=m	anrac{pi}{m}.$$
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="%E7%AC%AC%E4%BA%8C%E5%B9%95%E3%80%80%E6%9F%AF%E8%A5%BF%EF%BC%9A%E4%B8%80%E7%9B%B4%E5%87%8F%E5%B0%8F%EF%BC%8C%E5%B0%B1%E8%83%BD%E5%B0%8F%E5%88%B0%E4%BB%BB%E4%BD%95%E7%A8%8B%E5%BA%A6%E5%90%97%EF%BC%9F">第二幕　柯西：一直减小，就能小到任何程度吗？<a class="anchor-link" href="#%E7%AC%AC%E4%BA%8C%E5%B9%95%E3%80%80%E6%9F%AF%E8%A5%BF%EF%BC%9A%E4%B8%80%E7%9B%B4%E5%87%8F%E5%B0%8F%EF%BC%8C%E5%B0%B1%E8%83%BD%E5%B0%8F%E5%88%B0%E4%BB%BB%E4%BD%95%E7%A8%8B%E5%BA%A6%E5%90%97%EF%BC%9F">¶</a></h2><p>柯西在1821年的《分析教程》中提醒读者：外切多边形面积可以不断减小，却不会小到任何程度，因为它向圆面积靠近。[史2，p26] 关键是分清“这个量在减小”和“它与目标的差能任意小”。</p>
-<p>把几何过程记成一列数，是把每步结果依次写作 $x_1,x_2,ldots$；$x_n$ 表示第 $n$ 步。先不急着给定义，看三份趋近2的报告。</p>
+<p>把几何过程记成一列数，是把每步结果依次写作 $x_1,x_2,\ldots$；$x_n$ 表示第 $n$ 步。先不急着给定义，看三份趋近2的报告。</p>
 </div>
 </div>
 </div>
@@ -8188,10 +8188,10 @@ $$L_m=rac m2sinrac{2pi}{m}&lt;pi&lt;U_m=m	anrac{pi}{m}.$$
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>给定容许误差，用希腊字母 $arepsilon$（读作 epsilon）表示，它是一个正数。再选一个位置 $N$，要求<strong>所有 $n&gt;N$ 的项</strong>都满足误差要求。$N$ 可以随误差改变；一旦这次选好，就不能让某个更靠后的项逃出去。</p>
-<p>这就是现代数列极限的定义：对实数数列 ${x_n}$ 和固定实数 $a$，若对任意 $arepsilon&gt;0$，都存在正整数 $N$，使每个 $n&gt;N$ 都有
-$$|x_n-a|&lt;arepsilon,$$
-就记作 $x_n	o a$，称 $a$ 为它的极限。绝对值表示距离；“任意”“先给误差”“全部后项”三个要求缺一不可。</p>
+<p>给定容许误差，用希腊字母 $\varepsilon$（读作 epsilon）表示，它是一个正数。再选一个位置 $N$，要求<strong>所有 $n&gt;N$ 的项</strong>都满足误差要求。$N$ 可以随误差改变；一旦这次选好，就不能让某个更靠后的项逃出去。</p>
+<p>这就是现代数列极限的定义：对实数数列 $\{x_n\}$ 和固定实数 $a$，若对任意 $\varepsilon&gt;0$，都存在正整数 $N$，使每个 $n&gt;N$ 都有
+$$|x_n-a|&lt;\varepsilon,$$
+就记作 $x_n\to a$，称 $a$ 为它的极限。绝对值表示距离；“任意”“先给误差”“全部后项”三个要求缺一不可。</p>
 </div>
 </div>
 </div>
@@ -8272,7 +8272,7 @@ $$|x_n-a|&lt;arepsilon,$$
 <p>当n&gt;N时，3/(n+2)不超过3/(N+3)。检验这个最大值是否严格小于ε；等于也不合格。</p>
 </details>
 <details><summary>提示3 · 完整解答与理由</summary>
-<p>默认误差下，<code>answer = 30</code> 合格，因为所有 $n&gt;30$ 都有 $3/(n+2)le3/33&lt;0.1$。</p>
+<p>默认误差下，<code>answer = 30</code> 合格，因为所有 $n&gt;30$ 都有 $3/(n+2)\le3/33&lt;0.1$。</p>
 <p>最早可取28；27的首个后项距离恰为0.1，不合格。若改成0.01，可取300，原来的30不再够用。</p>
 </details>
 </div>
@@ -8285,10 +8285,7 @@ $$|x_n-a|&lt;arepsilon,$$
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>这份证明只用一条比较：$n&gt;N$ 时，分母至少是 $N+3$。图没有画完无限多项，分式却控制了它们。</p>
-<p>若想为任意正误差选一个方便的阈值，可取 $N=lceil3/arepsilon
-ceil$。符号 $lceil t
-ceil$ 表示“不小于 $t$ 的最小整数”，叫上取整；例如 $lceil2.3
-ceil=3$。因为 $Nge3/arepsilon$ 且 $n&gt;N$，所以 $3/(n+2)&lt;arepsilon$。这给出了“每次先报精度，再选位置”的通用办法。</p>
+<p>若想为任意正误差选一个方便的阈值，可取 $N=\lceil3/\varepsilon\rceil$。符号 $\lceil t\rceil$ 表示“不小于 $t$ 的最小整数”，叫上取整；例如 $\lceil2.3\rceil=3$。因为 $N\ge3/\varepsilon$ 且 $n&gt;N$，所以 $3/(n+2)&lt;\varepsilon$。这给出了“每次先报精度，再选位置”的通用办法。</p>
 </div>
 </div>
 </div>
@@ -8309,7 +8306,7 @@ ceil=3$。因为 $Nge3/arepsilon$ 且 $n&gt;N$，所以 $3/(n+2)&lt;arepsilon$
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-1-2-C8%E3%80%80%E4%B8%8D%E8%BF%BD%E5%B0%8F%E6%95%B0%EF%BC%8C%E5%85%88%E5%AE%9A%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6">核心计算 <code>1-2-C8</code>　不追小数，先定停止条件<a class="anchor-link" href="#%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-1-2-C8%E3%80%80%E4%B8%8D%E8%BF%BD%E5%B0%8F%E6%95%B0%EF%BC%8C%E5%85%88%E5%AE%9A%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6">¶</a></h3><p>再看一个可精确控制的过程：把 $sqrt2$ 留在 $[1,2]$，每次用中点把区间平分，只保留平方值仍夹住2的一半。正数平方随数增大，因而保留下来的区间仍含 $sqrt2$；中点每次都是有理数，不会恰好等于它。</p>
+<h3 id="%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-1-2-C8%E3%80%80%E4%B8%8D%E8%BF%BD%E5%B0%8F%E6%95%B0%EF%BC%8C%E5%85%88%E5%AE%9A%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6">核心计算 <code>1-2-C8</code>　不追小数，先定停止条件<a class="anchor-link" href="#%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-1-2-C8%E3%80%80%E4%B8%8D%E8%BF%BD%E5%B0%8F%E6%95%B0%EF%BC%8C%E5%85%88%E5%AE%9A%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6">¶</a></h3><p>再看一个可精确控制的过程：把 $\sqrt{2}$ 留在 $[1,2]$，每次用中点把区间平分，只保留平方值仍夹住2的一半。正数平方随数增大，因而保留下来的区间仍含 $\sqrt{2}$；中点每次都是有理数，不会恰好等于它。</p>
 <p>做 $k$ 次，区间宽度为 $2^{-k}$，中点离真值至多半宽 $2^{-(k+1)}$。完整实数点存在的基础将在 N1-6 追问，这里使用熟悉的正平方根。</p>
 <p>将误差目标设为 <code>target=1/10000</code>。<strong>先算最少几次二分能让半宽不超过目标</strong>，填入 <code>answer</code> 后再运行；<code>steps</code> 只决定本次展示哪一步。</p>
 </div>

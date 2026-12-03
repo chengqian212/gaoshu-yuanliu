@@ -1,0 +1,20 @@
+{
+  "resources_commit": "294733486fa0ea164e3273d6d8b36f12e75d2f73",
+  "notebook_first_publish": "ea61f94985d50089be30a7c9e6590c3f6a19dc7b",
+  "resource_GET": "7项200/内容类型正确/二进制及HTML逐字节一致",
+  "final_GET": "5项200，文本经Git换行规范化后内容一致",
+  "remote_interactions": {
+    "a": "96边最小达标",
+    "b": "N28全部后项合格",
+    "c": "13步最少达标"
+  },
+  "remote_reader": {
+    "all_images_loaded": 7,
+    "math_containers": 103,
+    "math_errors": 0,
+    "video_ready": 4,
+    "video_play": "已通过浏览器原生控件开始播放，远程mp4地址正确"
+  },
+  "late_fix": "修复8个Markdown格的LaTeX转义；本地DOM根号2处分式3处，0错误；最终修复版再推送并GET核对。",
+  "remote_notebook_kernel": "下载版本干净内核7格0异常；此次仅Markdown修复，代码不变。"
+}
